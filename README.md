@@ -22,9 +22,9 @@ Let's begin
 - Karacktere Bewegungen
 - Wie die Levels aufgebaut sind
 - Play: Levels: 1-3
- 1 Greenhill zone
- 2 Space(?)
- 3 Eggman boss battle in greenhillzone then to Space(?)
+ 1. Greenhill zone
+ 2. Space(?)
+ 3. Eggman boss battle in greenhillzone then to Space(?)
 
 
 

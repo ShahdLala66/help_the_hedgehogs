@@ -2,9 +2,11 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
               xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools"
               android:layout_width="match_parent"
-              android:background="#b3cde0"
+              android:background="@drawable/sonicbg4"
               android:layout_height="match_parent"
-              android:orientation="vertical">
+              android:orientation="vertical"
+                >
+
     <TextView
             android:text="SONIC THE HEDGEHOG"
             android:layout_width="match_parent"
@@ -14,26 +16,44 @@
             app:drawableTint="#3F51B5"
             android:fontFamily="@font/changa_one"
             android:textSize="48sp"
-            android:textColor="#005B96"/>
+            android:textColor="#FFFFFF"/>
     <Button
-            android:text="Button"
+            android:text="Play"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:id="@+id/button" android:rotationY="0"
-            android:background="#00FFFFFF" app:iconTint="#234E6A" android:shadowColor="#0C102B"
-            android:textColor="#005B96" android:textSize="20sp" android:translationX="5px"
-            android:translationY="100px"/>
+            android:layout_height="wrap_content"
+            android:id="@+id/playbt"
+            android:rotationY="0"
+            android:background="#FFFFFF"
+            app:iconTint="#ED7220"
+            android:shadowColor="#242C65"
+            android:textColor="#FDFDFD"
+            android:textSize="20sp"
+            android:translationX="5px"
+            android:translationY="100px" android:backgroundTint="#FFFFFF"/>
     <Button
-            android:text="Button"
+            android:text="More about the stroy"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:id="@+id/button8" android:rotationY="0"
-            android:background="#00FFFFFF" app:iconTint="#234E6A" android:shadowColor="#0C102B"
-            android:textColor="#005B96" android:textSize="20sp" android:translationX="5px"
-            android:translationY="100px"/>
+            android:layout_height="wrap_content"
+            android:id="@+id/button8"
+            android:rotationY="0"
+            android:background="#FFFFFF" app:iconTint="#234E6A"
+            android:shadowColor="#0C102B"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:translationX="5px"
+            android:translationY="100px"
+            android:backgroundTint="#673AB7"/>
     <Button
-            android:text="Button"
+            android:text="Quit"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:id="@+id/button7" android:rotationY="0"
-            android:background="#00FFFFFF" app:iconTint="#234E6A" android:shadowColor="#0C102B"
-            android:textColor="#005B96" android:textSize="20sp" android:translationX="5px"
-            android:translationY="100px"/>
+            android:layout_height="wrap_content"
+            android:id="@+id/Quit"
+            android:rotationY="0"
+            android:background="#F8BBD0"
+            app:iconTint="#B2DFDB"
+            android:shadowColor="#0C102B"
+            android:textColor="#FFFFFF"
+            android:textSize="20sp"
+            android:translationX="5px"
+            android:translationY="100px" android:backgroundTint="#673AB7"/>
 </LinearLayout>

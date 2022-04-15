@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="fill_parent"
+                android:layout_height="fill_parent" >
+    <VideoView android:id="@+id/shadowcutscene"
+               android:layout_width="fill_parent"
+               android:layout_alignParentRight="true"
+               android:layout_alignParentLeft="true"
+               android:layout_alignParentTop="true"
+               android:layout_alignParentBottom="true"
+               android:layout_height="fill_parent">
+    </VideoView>
+
+    <Button
+            android:text="Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:id="@+id/skipbt"/>
+    <Button
+            android:text="back to Charchter page"
+            android:layout_width="145dp"
+            android:layout_height="61dp" android:id="@+id/backbt"
+            android:translationX="750px"
+            android:translationY="750px"/>
+
+</RelativeLayout>

@@ -1,4 +1,4 @@
-package com.sandipbhattacharya.videoviewdemo;
+package com.sandipbhattacharya.sonicgamesh;
 
 import android.content.Intent;
 import android.os.Bundle;
@@ -16,10 +16,8 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
 
-
-
         //ading video and full screen
-        VideoView videoView = findViewById(R.id.videoView);
+        VideoView videoView = findViewById(R.id.intro);
         videoView.setVideoPath("android.resource://"+getPackageName()+"/"+ R.raw.sonicintro);
         MediaController mediaController = new MediaController(this);
         mediaController.setAnchorView(videoView);
@@ -41,6 +39,7 @@ public class MainActivity extends AppCompatActivity {
             @Override
 
             public void onClick(View v) {
+
                 openNewActivity();
             }
         });
@@ -48,5 +47,11 @@ public class MainActivity extends AppCompatActivity {
     public void openNewActivity(){
         Intent intent = new Intent(this, MainMenu.class);
         startActivity(intent);
+    }
+
+    @Override
+    protected void onDestroy() {
+        super.onDestroy();
+        System.exit(0);
     }
 }

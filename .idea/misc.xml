@@ -3,6 +3,20 @@
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/drawable/ic_launcher_background.xml" value="0.13177083333333334" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_charpage.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_level.xml" value="0.11956521739130435" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_level2.xml" value="0.11956521739130435" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_main.xml" value="0.22" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_main_menu.xml" value="0.18" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_main_thread.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_shadow_level.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_sonicchar.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_soniclevel.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/charsonic.xml" value="0.25" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/levelx.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/shadowchar.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/sonicchar.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/VideoView-Demo-master/app/src/main/res/layout/activity_main.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/VideoView-Demo-master/app/src/main/res/layout/activity_main_menu.xml" value="0.25" />
         <entry key="..\:/YouTube/VideoView Demo/Latest code/VideoViewDemo/app/src/main/res/layout/activity_main.xml" value="0.30416666666666664" />

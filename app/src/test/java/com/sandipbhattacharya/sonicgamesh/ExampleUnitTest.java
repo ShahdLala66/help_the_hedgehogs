@@ -1,4 +1,4 @@
-package com.sandipbhattacharya.videoviewdemo;
+package com.sandipbhattacharya.sonicgamesh;
 
 import org.junit.Test;
 

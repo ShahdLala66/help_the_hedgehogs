@@ -44,7 +44,7 @@ public class ShadowcharActivity extends AppCompatActivity {
         public void onClick(View view) {
             switch (view.getId()) {
                 case R.id.skipbt:
-                    Intent intent1 = new Intent(ShadowcharActivity.this, level.class);
+                    Intent intent1 = new Intent(ShadowcharActivity.this, level1.class);
                     startActivity(intent1);
                     Toast.makeText(ShadowcharActivity.this, "Watch this cutscene first", Toast.LENGTH_SHORT).show();
                     break;

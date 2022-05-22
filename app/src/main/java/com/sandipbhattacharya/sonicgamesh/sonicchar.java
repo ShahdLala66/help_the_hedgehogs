@@ -43,7 +43,7 @@ public class sonicchar extends AppCompatActivity {
         public void onClick(View view) {
             switch (view.getId()) {
                 case R.id.skipbt:
-                    Intent intent1 = new Intent(sonicchar.this, level.class);
+                    Intent intent1 = new Intent(sonicchar.this, LevelSonic.class);
                     startActivity(intent1);
                     Toast.makeText(sonicchar.this, "I dont know", Toast.LENGTH_SHORT).show();
                     break;

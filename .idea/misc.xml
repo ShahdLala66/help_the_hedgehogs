@@ -1,20 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="ASMSmaliIdeaPluginConfiguration">
+    <asm skipDebug="true" skipFrames="true" skipCode="false" expandFrames="false" />
+    <groovy codeStyle="LEGACY" />
+  </component>
   <component name="DesignSurface">
     <option name="filePathToZoomLevelMap">
       <map>
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/drawable/ic_launcher_background.xml" value="0.13177083333333334" />
-        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_charpage.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_charpage.xml" value="0.25" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_level.xml" value="0.11956521739130435" />
-        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_level2.xml" value="0.11956521739130435" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_level1.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_level2.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_level_sonic.xml" value="0.13073394495412843" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_main.xml" value="0.22" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_main22.xml" value="0.13722826086956522" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_main_menu.xml" value="0.18" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_main_thread.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_shadow_level.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_show_result.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_sonicchar.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/activity_soniclevel.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/charsonic.xml" value="0.25" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/levelx.xml" value="0.1" />
+        <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/result_sonic.xml" value="0.10597826086956522" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/shadowchar.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/SonicThehedgehogSh/app/src/main/res/layout/sonicchar.xml" value="0.1" />
         <entry key="..\:/Users/shahd/Documents/VideoView-Demo-master/app/src/main/res/layout/activity_main.xml" value="0.1" />

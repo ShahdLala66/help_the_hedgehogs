@@ -2,5 +2,8 @@
 <resources>
     <array name="preloaded_fonts" translatable="false">
         <item>@font/changa_one</item>
+        <item>@font/pangolin</item>
+        <item>@font/press_start_2p</item>
+        <item>@font/rubik_mono_one</item>
     </array>
 </resources>

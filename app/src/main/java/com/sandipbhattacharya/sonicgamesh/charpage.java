@@ -13,10 +13,10 @@ public class charpage extends MainMenu implements View.OnClickListener {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-
+        setContentView(R.layout.activity_charpage);
 
         //2 buttins hinfügen mit switch case
-        setContentView(R.layout.activity_charpage);
+
         Button button1 = findViewById(R.id.playsonicbt);
         Button button2 = findViewById(R.id.playshadowbt);
 
@@ -47,6 +47,10 @@ public class charpage extends MainMenu implements View.OnClickListener {
                 break;
         }
         }
+    protected void onPause(){
+        super.onPause();
+
+    }
 
 //ich weiß nicht was das ist aber ohne es funk es nicht
     @Override

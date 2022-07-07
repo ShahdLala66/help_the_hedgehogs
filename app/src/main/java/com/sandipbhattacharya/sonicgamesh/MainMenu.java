@@ -4,8 +4,11 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.View.OnClickListener;
 import android.widget.Button;
+import android.widget.Toast;
 
 public class MainMenu extends MainActivity {
+    private long backPressedTime;
+    private Toast backToast;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
 
@@ -18,7 +21,8 @@ public class MainMenu extends MainActivity {
         Quit.setOnClickListener(new View.OnClickListener() {
 
             public void onClick(View v) {
-                finish();
+                finishAffinity(); //alle activiteten werden geschlossen
+
             }
         });
 
@@ -39,6 +43,36 @@ public class MainMenu extends MainActivity {
         Intent intent = new Intent(this, charpage.class);
         startActivity(intent);
     }
+
+    protected void onPause(){
+        super.onPause();
+
+    }
+    @Override
+    protected void onResume() {
+        super.onResume();
+    }
+
+    @Override
+    public void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+    }
+
+    //tap twice to exit
+    @Override
+    public void onBackPressed() {
+        if (backPressedTime + 2000 > System.currentTimeMillis()) {
+            backToast.cancel();
+            super.onBackPressed();
+            return;
+        } else {
+            backToast = Toast.makeText(getBaseContext(), "Press back again to exit", Toast.LENGTH_SHORT);
+            backToast.show();
+        }
+
+        backPressedTime = System.currentTimeMillis();
+    }
+
 
 
 

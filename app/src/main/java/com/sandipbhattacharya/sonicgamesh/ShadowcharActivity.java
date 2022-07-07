@@ -17,19 +17,6 @@ public class ShadowcharActivity extends AppCompatActivity {
         setContentView(R.layout.shadowchar);
 
 
-        //ading video and full screen
-        VideoView videoView = findViewById(R.id.shadowcutscene);
-        videoView.setVideoPath("android.resource://"+getPackageName()+"/"+ R.raw.shadowcutsc);
-        MediaController mediaController = new MediaController(this);
-        mediaController.setAnchorView(videoView);
-        videoView.setMediaController(mediaController);
-
-        //hiding control wigets
-        MediaController ctrl = new MediaController(videoView.getContext());
-        ctrl.setVisibility(VideoView.GONE);
-        videoView.setMediaController(ctrl);
-        //auto start
-        videoView.start();
 
         defineButtons();
     }
@@ -44,7 +31,7 @@ public class ShadowcharActivity extends AppCompatActivity {
         public void onClick(View view) {
             switch (view.getId()) {
                 case R.id.skipbt:
-                    Intent intent1 = new Intent(ShadowcharActivity.this, level1.class);
+                    Intent intent1 = new Intent(ShadowcharActivity.this, shadow_level.class);
                     startActivity(intent1);
                     Toast.makeText(ShadowcharActivity.this, "Watch this cutscene first", Toast.LENGTH_SHORT).show();
                     break;
@@ -55,4 +42,20 @@ public class ShadowcharActivity extends AppCompatActivity {
             }
         }
     };
+    protected void onPause(){
+        super.onPause();
+
+    }
+    @Override
+    protected void onResume() {
+        super.onResume();
+    }
+
+    @Override
+    public void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+    }
+
+
+
 }

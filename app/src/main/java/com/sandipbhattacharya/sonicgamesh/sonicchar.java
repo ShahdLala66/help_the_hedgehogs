@@ -17,7 +17,7 @@ public class sonicchar extends AppCompatActivity {
         setContentView(R.layout.sonicchar);
 
         //ading video and full screen
-        VideoView videoView = findViewById(R.id.soniccutscene);
+       /* VideoView videoView = findViewById(R.id.soniccutscene);
         videoView.setVideoPath("android.resource://" + getPackageName() + "/" + R.raw.soniccutsc);
         MediaController mediaController = new MediaController(this);
         mediaController.setAnchorView(videoView);
@@ -29,7 +29,7 @@ public class sonicchar extends AppCompatActivity {
         videoView.setMediaController(ctrl);
         //auto start
         videoView.start();
-
+*/
         defineButtons();
     }
 
@@ -54,6 +54,21 @@ public class sonicchar extends AppCompatActivity {
             }
         }
     };
+    protected void onPause(){
+        super.onPause();
+
+
+    }
+    @Override
+    protected void onResume() {
+        super.onResume();
+    }
+
+    @Override
+    public void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+    }
+
 }
 
 

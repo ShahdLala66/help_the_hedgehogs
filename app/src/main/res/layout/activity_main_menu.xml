@@ -1,60 +1,131 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-              xmlns:app="http://schemas.android.com/apk/res-auto"
-              xmlns:tools="http://schemas.android.com/tools"
-              android:layout_width="match_parent"
-              android:background="@drawable/sonicbg4"
-              android:layout_height="match_parent"
-              android:orientation="vertical"
-                >
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+                                                   xmlns:app="http://schemas.android.com/apk/res-auto"
+                                                   xmlns:tools="http://schemas.android.com/tools"
+                                                   android:layout_width="match_parent"
+                                                   android:background="@drawable/bg2"
+                                                   android:layout_height="match_parent"
+                                                   android:id="@+id/linearLayout2">
 
+    <ImageView
+            android:layout_width="769dp"
+            android:layout_height="261dp" app:srcCompat="@drawable/realyellow" android:id="@+id/imageView5"
+            app:layout_constraintTop_toTopOf="@+id/gl4r"
+            app:layout_constraintBottom_toTopOf="@+id/gl50r" app:layout_constraintVertical_bias="1.0"
+            app:layout_constraintEnd_toStartOf="@+id/gl98t"
+            app:layout_constraintStart_toStartOf="@+id/gl2t" app:layout_constraintHorizontal_bias="0.604"/>
     <TextView
-            android:text="SONIC THE HEDGEHOG"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:text="Help The Hedgehogs"
+            android:layout_width="575dp"
+            android:layout_height="51dp"
             android:id="@+id/textView"
-            android:clickable="true"
-            app:drawableTint="#3F51B5"
-            android:fontFamily="@font/changa_one"
-            android:textSize="48sp"
-            android:textColor="#FFFFFF"/>
+            android:textColor="#4A148C"
+            android:fontFamily="@font/press_start_2p"
+            android:textSize="30dp"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" android:layout_marginTop="40dp"
+            app:layout_constraintBottom_toTopOf="@+id/gl20r"
+            app:layout_constraintVertical_bias="0.0"/>
     <Button
             android:text="Play"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/playbt"
             android:rotationY="0"
-            android:background="#FFFFFF"
-            app:iconTint="#ED7220"
-            android:shadowColor="#242C65"
-            android:textColor="#FDFDFD"
             android:textSize="20sp"
             android:translationX="5px"
-            android:translationY="100px" android:backgroundTint="#FFFFFF"/>
+            android:translationY="100px"
+            android:textColor="#4A148C"
+            android:backgroundTint="#FEEB72"
+            app:layout_constraintStart_toStartOf="@+id/gl25t"
+            app:layout_constraintEnd_toStartOf="@+id/gl75t" app:layout_constraintTop_toTopOf="@+id/gl20r"
+            app:layout_constraintBottom_toTopOf="@+id/gl50r" app:layout_constraintVertical_bias="0.120000005"/>
     <Button
             android:text="More about the stroy"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:textColor="#4A148C"
             android:id="@+id/button8"
-            android:rotationY="0"
-            android:background="#FFFFFF" app:iconTint="#234E6A"
-            android:shadowColor="#0C102B"
-            android:textColor="#FFFFFF"
             android:textSize="20sp"
             android:translationX="5px"
+            android:backgroundTint="#FEEB72"
             android:translationY="100px"
-            android:backgroundTint="#673AB7"/>
+            app:layout_constraintEnd_toStartOf="@+id/gl75t"
+            app:layout_constraintStart_toStartOf="@+id/gl25t" app:layout_constraintTop_toBottomOf="@+id/playbt"
+            android:layout_marginTop="24dp" app:layout_constraintHorizontal_bias="0.503"
+            app:layout_constraintBottom_toTopOf="@+id/gl80r" app:layout_constraintVertical_bias="0.120000005"/>
     <Button
             android:text="Quit"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:id="@+id/Quit"
             android:rotationY="0"
-            android:background="#F8BBD0"
-            app:iconTint="#B2DFDB"
-            android:shadowColor="#0C102B"
-            android:textColor="#FFFFFF"
+            android:textColor="#4A148C"
+            android:backgroundTint="#FEEB72"
             android:textSize="20sp"
             android:translationX="5px"
-            android:translationY="100px" android:backgroundTint="#673AB7"/>
-</LinearLayout>
+            android:translationY="100px"
+            app:layout_constraintEnd_toStartOf="@+id/gl75t"
+            app:layout_constraintStart_toStartOf="@+id/gl25t" app:layout_constraintTop_toBottomOf="@+id/button8"
+            app:layout_constraintBottom_toTopOf="@+id/gl96r" app:layout_constraintVertical_bias="0.35000002"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl50t"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.5"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl50r"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.5"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl25t"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.25"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl75t"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.75"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl20r"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.20"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl80r"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.80"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl98t"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="1.0"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl2t"
+            android:orientation="vertical"
+            app:layout_constraintGuide_percent="0.00"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl96r"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="1.0"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl4r"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -3,14 +3,6 @@
                 xmlns:app="http://schemas.android.com/apk/res-auto"
                 android:layout_width="fill_parent"
                 android:layout_height="fill_parent" >
-    <VideoView android:id="@+id/intro"
-               android:layout_width="fill_parent"
-               android:layout_alignParentRight="true"
-               android:layout_alignParentLeft="true"
-               android:layout_alignParentTop="true"
-               android:layout_alignParentBottom="true"
-               android:layout_height="fill_parent">
-    </VideoView>
     <Button
             android:layout_width="1000dp"
             android:layout_height="10000dp" android:id="@+id/buttonStart"
@@ -20,11 +12,18 @@
 
 
             app:iconTint="#373FD8" app:rippleColor="#203891" android:background="#00FFFFFF" android:text="."/>
+    <VideoView android:id="@+id/intro"
+               android:layout_width="fill_parent"
+               android:layout_alignParentRight="true"
+               android:layout_alignParentLeft="true"
+               android:layout_alignParentTop="true"
+               android:layout_alignParentBottom="true"
+               android:layout_height="fill_parent">
+    </VideoView>
     <TextView
-            android:text="Click Anywhere to start"
+            android:text="Click Anywhere to start LOS GEHT ES"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content" android:id="@+id/textView2"
-            android:translationX="750px"
-            android:translationY="750px"/>
+            android:layout_height="wrap_content" android:id="@+id/textView2" android:layout_alignParentBottom="true"
+            android:layout_marginBottom="69dp" android:layout_alignParentEnd="true" android:layout_marginEnd="429dp"/>
 
 </RelativeLayout>

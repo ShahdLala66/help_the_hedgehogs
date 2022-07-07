@@ -54,4 +54,18 @@ public class MainActivity extends AppCompatActivity {
         super.onDestroy();
         System.exit(0);
     }
+    protected void onPause(){
+        super.onPause();
+
+    }
+    @Override
+    protected void onResume() {
+        super.onResume();
+    }
+
+    @Override
+    public void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+    }
+
 }

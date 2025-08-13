@@ -13,13 +13,8 @@
             android:layout_height="108dp" app:srcCompat="@drawable/eg" android:id="@+id/blue"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintHorizontal_bias="0.676" tools:layout_editor_absoluteY="157dp"/>
-    <ImageView
-            android:layout_width="116dp"
-            android:layout_height="102dp" app:srcCompat="@drawable/sh_shadow" android:id="@+id/bot"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
-            android:layout_marginTop="240dp" app:layout_constraintHorizontal_bias="0.163"/>
+            app:layout_constraintHorizontal_bias="0.668" app:layout_constraintTop_toTopOf="parent"
+            android:layout_marginTop="196dp"/>
     <ImageView
             android:layout_width="1262dp"
             android:layout_height="102dp" app:srcCompat="@drawable/s_see" android:id="@+id/layer1"
@@ -222,4 +217,10 @@
             android:id="@+id/gl4r"
             android:orientation="horizontal"
             app:layout_constraintGuide_percent="0.0"/>
+    <Button
+            android:text="Button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:id="@+id/jump"
+            app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@+id/button"
+            app:layout_constraintBottom_toBottomOf="parent"/>
 </androidx.constraintlayout.widget.ConstraintLayout>

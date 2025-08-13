@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".shadow_level"
+        android:background="@drawable/b">
+
+
+    <ImageView
+            android:layout_width="1204dp"
+            android:layout_height="161dp" app:srcCompat="@drawable/sh_floor" android:id="@+id/floor"
+            app:layout_constraintStart_toStartOf="@+id/gl2t"
+            app:layout_constraintEnd_toStartOf="@+id/gl98t" app:layout_constraintTop_toTopOf="@+id/gl80r"
+            android:layout_marginTop="24dp" app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintHorizontal_bias="0.501" app:layout_constraintVertical_bias="0.359"/>
+    <ImageView
+            android:layout_width="421dp"
+            android:layout_height="264dp"
+            app:srcCompat="@drawable/sh_buildings5"
+            android:id="@+id/sh_buildings3"
+            app:layout_constraintEnd_toStartOf="@+id/gl98t"
+            app:layout_constraintStart_toStartOf="@+id/gl50t"
+            app:layout_constraintTop_toTopOf="@+id/gl20r"
+            app:layout_constraintBottom_toTopOf="@+id/gl50r" app:layout_constraintHorizontal_bias="0.0"
+            app:layout_constraintVertical_bias="0.121"/>
+    <ImageView
+            android:layout_width="298dp"
+            android:layout_height="240dp" app:srcCompat="@drawable/sh_building1" android:id="@+id/building1"
+            app:layout_constraintTop_toTopOf="@+id/gl20r"
+            app:layout_constraintStart_toStartOf="@+id/gl2t"
+            app:layout_constraintBottom_toTopOf="@+id/gl90r" app:layout_constraintVertical_bias="0.918"
+            android:layout_marginStart="180dp"/>
+    <ImageView
+            android:layout_width="414dp"
+            android:layout_height="253dp" app:srcCompat="@drawable/buildings2"
+            android:id="@+id/building2"
+            app:layout_constraintBottom_toTopOf="@+id/ring2" app:layout_constraintEnd_toStartOf="@+id/gl75t"
+            app:layout_constraintStart_toStartOf="parent"/>
+    <ImageView
+            android:layout_width="532dp"
+            android:layout_height="242dp" app:srcCompat="@drawable/sh_building3" android:id="@+id/sh_building3"
+            app:layout_constraintTop_toTopOf="@+id/gl4r" app:layout_constraintEnd_toStartOf="@+id/gl75t"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintHorizontal_bias="0.0" android:layout_marginTop="96dp"/>
+
+
+    <ImageView
+                android:layout_width="25dp"
+                android:layout_height="22dp"
+                app:srcCompat="@drawable/ring"
+                android:id="@+id/ring2"
+                app:layout_constraintEnd_toStartOf="@+id/gl50t"
+                app:layout_constraintStart_toStartOf="@+id/gl25t"
+                app:layout_constraintTop_toTopOf="@+id/gl80r"
+                app:layout_constraintBottom_toTopOf="@+id/gl96r"
+                app:layout_constraintHorizontal_bias="0.0"
+                app:layout_constraintVertical_bias="0.733"/>
+    <ImageView
+            android:layout_width="47dp"
+            android:layout_weight="1"
+            android:layout_height="41dp" app:srcCompat="@drawable/sh_shadow"
+            android:id="@+id/shadow"
+            app:layout_constraintEnd_toStartOf="@+id/gl25t"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintHorizontal_bias="0.578"
+            app:layout_constraintBottom_toTopOf="@+id/gl90r" app:layout_constraintTop_toTopOf="@+id/gl50r"
+            app:layout_constraintVertical_bias="0.659"/>
+
+
+    <ImageView
+            android:layout_width="154dp"
+            android:layout_height="149dp" app:srcCompat="@drawable/sh_lamp" android:id="@+id/lamp"
+            app:layout_constraintTop_toTopOf="@+id/gl20r"
+            app:layout_constraintEnd_toStartOf="@+id/gl75t"
+            android:layout_marginTop="108dp" android:layout_marginEnd="4dp"
+            app:layout_constraintStart_toStartOf="@+id/gl50t"/>
+    <TextView android:layout_width="332dp"
+              android:layout_height="wrap_content"
+              android:id="@+id/startTx"
+              android:textColor="@color/white"
+              android:text="Tap to start"
+              android:textSize="25pt"
+              android:layout_gravity="center"
+              app:layout_constraintEnd_toStartOf="@+id/gl75t" app:layout_constraintStart_toStartOf="@+id/gl25t"
+              app:layout_constraintTop_toTopOf="@+id/gl4r" app:layout_constraintBottom_toTopOf="@+id/gl80r"
+              app:layout_constraintVertical_bias="0.658">
+    </TextView>
+    <TextView
+            android:text=" 0x"
+            android:textSize="10pt"
+            android:textColor="@color/white"
+            android:padding="1dp"
+            android:layout_width="51dp"
+            android:layout_height="38dp"
+            android:id="@+id/ringscore"
+            app:layout_constraintStart_toEndOf="@+id/ring2" app:layout_constraintEnd_toStartOf="@+id/gl50t"
+            app:layout_constraintBottom_toTopOf="@+id/gl96r" app:layout_constraintTop_toTopOf="@+id/gl80r"
+
+            app:layout_constraintHorizontal_bias="0.0" app:layout_constraintVertical_bias="0.909"/>
+    <FrameLayout
+            android:layout_width="877dp"
+            android:layout_height="412dp"
+            android:id="@+id/frame"
+            app:layout_constraintEnd_toStartOf="@+id/gl98t" app:layout_constraintStart_toStartOf="@+id/gl2t"
+            app:layout_constraintTop_toTopOf="@+id/gl4r" app:layout_constraintBottom_toTopOf="@+id/gl96r"
+            app:layout_constraintVertical_bias="1.0">
+
+        <ImageView
+                android:layout_width="36dp"
+                android:layout_height="33dp"
+                app:srcCompat="@drawable/ring"
+                android:id="@+id/ring"
+                app:layout_constraintEnd_toStartOf="@+id/gl50t" app:layout_constraintStart_toStartOf="@+id/gl25t"
+                app:layout_constraintTop_toTopOf="@+id/gl50r" app:layout_constraintBottom_toTopOf="@+id/gl80r"/>
+
+        <ImageView
+                android:layout_width="63dp"
+                android:layout_height="64dp"
+                app:srcCompat="@drawable/sh_badguy2"
+                android:id="@+id/badguy2"
+                app:layout_constraintEnd_toStartOf="@+id/gl75t" app:layout_constraintStart_toStartOf="@+id/gl50t"
+                app:layout_constraintTop_toTopOf="@+id/gl50r" app:layout_constraintBottom_toTopOf="@+id/gl80r"
+                app:layout_constraintHorizontal_bias="0.853" app:layout_constraintVertical_bias="1.0"/>
+        <ImageView
+                android:layout_width="59dp"
+                android:layout_height="63dp"
+                app:srcCompat="@drawable/sh_badguy1"
+                android:id="@+id/badguy1"
+                app:layout_constraintEnd_toStartOf="@+id/gl75t" app:layout_constraintStart_toStartOf="@+id/gl50t"
+                app:layout_constraintTop_toTopOf="@+id/gl50r" app:layout_constraintBottom_toTopOf="@+id/gl80r"
+                app:layout_constraintHorizontal_bias="0.471" app:layout_constraintVertical_bias="0.13"></ImageView>
+
+    </FrameLayout>
+    <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl50t"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.5"/>
+    <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl50r"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.5"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl25t"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.25"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl75t"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.75"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl20r"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.20"/>
+    <androidx.constraintlayout.widget.Guideline
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/gl80r"
+            android:orientation="horizontal"
+            app:layout_constraintGuide_percent="0.8004866"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl90r"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.9075426"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl98t"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="1.0"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl2t"
+                android:orientation="vertical"
+                app:layout_constraintGuide_percent="0.00"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl96r"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="1.0"/>
+        <androidx.constraintlayout.widget.Guideline
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:id="@+id/gl4r"
+                android:orientation="horizontal"
+                app:layout_constraintGuide_percent="0.0"/>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

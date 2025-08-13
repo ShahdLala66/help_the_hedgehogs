@@ -59,7 +59,6 @@ public class LevelSonic extends AppCompatActivity {
     public int scoreInt;
     public int ringScoreInt;
     private int m;
-    int ringSpeed, sonicSpeed, chilliDogspeed, enemy1Speed, enemy2Speed;
 
 
 
@@ -180,16 +179,7 @@ public class LevelSonic extends AppCompatActivity {
 
 
     private void hitCheck(){
-        //enenmy 1
-//        float orangeCenterX = orangeX + orange.getWidth() / 2.0f;
-//        float orangeCenterY = orangeY + orange.getHeight() / 2.0f;
-//
-//        if (0 <= orangeCenterX && orangeCenterX <= boxSize &&
-//                boxY <= orangeCenterY && orangeCenterY <= boxY + boxSize) {
-//            orangeX = -100.0f;
-//            score += 10;
-//            //soundPlayer.playHitSound();
-//        }
+
         sonicSize = sonic.getHeight();//weil quadrat es ist egal ob beide oder nur höhe oder breite
         // ring
         float ringCenterX = ringX + ring.getWidth() / 2.0f;
@@ -237,7 +227,6 @@ public class LevelSonic extends AppCompatActivity {
             scoreTx.setText(scoreInt + "x ");
             return;
 
-
         }
 
         if (0 <= blackCenterX && blackCenterX <= sonicSize &&
@@ -249,14 +238,12 @@ public class LevelSonic extends AppCompatActivity {
                 timer.cancel();
                 timer = null;
             }
-
             // Show ResultActivity
             Intent intent = new Intent(getApplicationContext(), showResult.class);
             intent.putExtra("SCORE",  scoreInt);
             startActivity(intent);
             return;
         }
-
         // enemy2
         float beeCenterX = enemy2X + enemy2.getWidth() / 2.0f;
         float beekCenterY = enemy2Y + enemy2.getHeight() / 2.0f;
@@ -267,9 +254,7 @@ public class LevelSonic extends AppCompatActivity {
             hilfe=1;
             scoreTx.setText(scoreInt + "x ");
             return;
-
         }
-
         else if (0 <= beeCenterX && beeCenterX <= sonicSize &&
                 sonicY <= beekCenterY && beekCenterY <= sonicY + sonicSize && scoreInt==0 && hilfe!=1) {
 
@@ -277,7 +262,6 @@ public class LevelSonic extends AppCompatActivity {
                 timer.cancel();
                 timer = null;
             }
-
             // Show ResultActivity
             Intent intent = new Intent(getApplicationContext(), showResult.class);
             intent.putExtra("SCORE",  scoreInt);
@@ -285,7 +269,7 @@ public class LevelSonic extends AppCompatActivity {
             return;
         }
 
-        if (scoreInt == 2) {
+        if (scoreInt ==3) {
 
             timer.cancel();
             timer = null;
@@ -296,7 +280,6 @@ public class LevelSonic extends AppCompatActivity {
         return;
 
     }
-
 
     int i;
 
@@ -311,10 +294,9 @@ public class LevelSonic extends AppCompatActivity {
             timer2.schedule(new TimerTask() {
                 @Override
                 public void run() {
-                    //what you want to do
                    sonicY += 210;
                 }
-            }, 5000, 5000000);//wait 0 ms before doing the action and do it evry 1000ms (1second)
+            }, 5000, 5000000);//warte 0 ms bevor doing die action und do it evry 1000ms (1second)
            // timer2.cancel();//stop the timer */
             //springe!!
             // FrameHeight
@@ -352,25 +334,18 @@ public class LevelSonic extends AppCompatActivity {
             //action_flg = false;
             //geht wieder nach unten
               sonicY+=225;
-
-
         }
-
-
-
-
         return super.onTouchEvent(event);
     }
 
 
-
     private void changePos() {
-        hitCheck();
+        hitCheck(); //wenn timer =0 ist dann ruft der programm dieser methode auf
         //bot- boden
         //Geschwindigkeit, bei jeden touch wird es 0.5 sch  neller
         enemy1X -=2;
         if(enemy1X <0) {
-            enemy1X= screenWidth + 5000;
+            enemy1X= screenWidth + 200;
             enemy1Y = (float) ((percent * frameHeight) - enemy1.getHeight() * 0.5);
         }
 
@@ -417,10 +392,6 @@ public class LevelSonic extends AppCompatActivity {
 
         }
     }
-
-
-
-
 
 }
 

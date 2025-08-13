@@ -69,7 +69,7 @@ public class shadow_level extends AppCompatActivity {
 
 
 
-//if score =/ 0 => score=0 (loose rings)
+                //if score =/ 0 => score=0 (loose rings)
                 //if onAction sonic old disapper, sonic rolling appear erst aber nch score 50
 /////////////////////////Hintergrund///////////////////////////////////////////////////////
 
@@ -176,7 +176,7 @@ public class shadow_level extends AppCompatActivity {
 
                 if ((0 <= ringCenterX && ringCenterX <= shadowSize) &&
                         (shadowY <= ringCenterY) && (ringCenterY <= shadowY + shadowSize)) {
-                    ringX = -30000;
+                    ringX = -500.0f;
                     ring.setX(ringX);
                     ringScoreInt += 1; //+ score
                     scoreRingTx.setText( ringScoreInt + "x ");
@@ -193,7 +193,7 @@ public class shadow_level extends AppCompatActivity {
 
                 if (0 <= blackCenterX && blackCenterX <= shadowSize &&
                         shadowY <= blackCenterY && blackCenterY <= shadowY + shadowSize && scoreInt==0 ) {
-                    if (timer != null) {
+                    if (timer != null) { //timer und handler stoppen sonst macht es probleme
                         timer.cancel();
                         timer = null;
                     }
@@ -257,7 +257,7 @@ public class shadow_level extends AppCompatActivity {
                     percent2 = ((ConstraintLayout.LayoutParams)guidleine.getLayoutParams()).guidePercent;
 
 
-                    shadowY = (float) ((percent2* frameHeight) - shadow.getHeight() * 2.5);
+                    shadowY = (float) ((percent2* frameHeight) - shadow.getHeight() * 2.2);
                     shadow.setY(shadowY);
 
                     startTx.setVisibility(View.GONE);

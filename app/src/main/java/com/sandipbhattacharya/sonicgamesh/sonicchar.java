@@ -16,20 +16,7 @@ public class sonicchar extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.sonicchar);
 
-        //ading video and full screen
-       /* VideoView videoView = findViewById(R.id.soniccutscene);
-        videoView.setVideoPath("android.resource://" + getPackageName() + "/" + R.raw.soniccutsc);
-        MediaController mediaController = new MediaController(this);
-        mediaController.setAnchorView(videoView);
-        videoView.setMediaController(mediaController);
 
-        //hiding control wigets
-        MediaController ctrl = new MediaController(videoView.getContext());
-        ctrl.setVisibility(VideoView.GONE);
-        videoView.setMediaController(ctrl);
-        //auto start
-        videoView.start();
-*/
         defineButtons();
     }
 
